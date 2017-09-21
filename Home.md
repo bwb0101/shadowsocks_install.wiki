@@ -12,3 +12,5 @@ chmod +x shadowsocks.sh
 
 卸载方法：  
 ./shadowsocks.sh uninstall
+
+日志文件在/var/log/shadowsocks
