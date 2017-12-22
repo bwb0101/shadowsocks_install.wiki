@@ -1,7 +1,7 @@
 安装：  
 wget --no-check-certificate https://raw.githubusercontent.com/jkingben/shadowsocks_install/master/shadowsocksR.sh  
-chmod +x shadowsocks.sh  
-./shadowsocks.sh 2>&1 | tee shadowsocks.log  
+chmod +x shadowsocksR.sh  
+./shadowsocksR.sh 2>&1 | tee shadowsocks.log  
 
 一路回车结束，结束后用自己的文件配置替换/etc/shadowsocks.json
 
